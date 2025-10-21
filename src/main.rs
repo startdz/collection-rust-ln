@@ -16,7 +16,7 @@ fn contoh_vector() {
     names.push(String::from("Fuad"));
     names.push(String::from("Jabbar"));
     names.push(String::from("Dzakwan"));
-    for name in names {
+    for name in &names {
         println!("{name}");
     }
 }
